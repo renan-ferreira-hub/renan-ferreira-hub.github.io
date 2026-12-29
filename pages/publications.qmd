@@ -1,0 +1,34 @@
+---
+title: "Publications"
+---
+
+## Journal articles
+
+\begingroup
+\setlength{\parindent}{-0.2in}
+\setlength{\leftskip}{0.2in}
+\setlength{\parskip}{8pt}
+
+```{r}
+pacman::p_load(RefManageR, here)
+bib <- ReadBib(here::here("publications.bib"), check = FALSE)
+BibOptions(bib.style = "authoryear", sorting = "ydnt")  # year descending
+```
+
+```{r}
+#| output: asis
+print(bib[bibtype = "Article"])
+```
+
+
+## Peer-reviewed Conference Proceedings
+
+```{r}
+#| output: asis
+print(bib[bibtype = "Proceedings"])
+```
+
+
+
+
+\endgroup
