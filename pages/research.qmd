@@ -12,6 +12,7 @@ Do bilinguals bring their first language's way of describing motion into reading
 
 **Outputs:** [methods paper in *Fórum Linguístico* (2026)](https://periodicos.ufsc.br/index.php/forum/article/view/111809) · [pilot study, UFPEL Graduate Studies Conference 2024](https://cti.ufpel.edu.br/siepe/arquivos/2024/LA_03940.pdf) · [talks](talks.qmd) · journal article in preparation
 
+
 ### Do genre labels tell us how people read?
 
 *With Victor Kuperman (McMaster University)* · Eye-tracking corpora · Mixed-effects models and classification
@@ -20,6 +21,7 @@ Eye-movement studies often compare texts labelled by where they come from, such 
 
 **Outputs:** [talks at LACEM 2025, CELSUL 2026 and ARiEAL](talks.qmd) · manuscript under review
 
+
 ### What people want to know about language
 
 *With Victor Kuperman (McMaster University)* · Survey data · Sentence embeddings and clustering
@@ -27,6 +29,8 @@ Eye-movement studies often compare texts labelled by where they come from, such 
 What do non-linguists want to know about language, and how does that compare with what they think linguists study? This project analyses free-text answers from over 2,000 people in six samples: Brazilian and European Portuguese, Latin American and European Spanish, and French from France and Canada. Using multilingual sentence embeddings and clustering, we map the topics people raise and compare them across languages and regions.
 
 **Status:** analysis in progress
+
+---
 
 ## Past projects
 
