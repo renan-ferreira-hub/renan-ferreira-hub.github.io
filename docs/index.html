@@ -4271,7 +4271,7 @@ vertical-align: -.125em;
 </div>
   </div>
   <div class="about-contents"><div id="about-heading">
-<p>Hi! I’m a psycholinguist at the Federal University of Pelotas (UFPEL (https://portal.ufpel.edu.br/en/)), Brazil, where I work as a researcher and sessional lecturer.</p>
+<p>Hi! I’m a psycholinguist at the Federal University of Pelotas (<a href="https://portal.ufpel.edu.br/en/">UFPEL</a>), Brazil, where I work as a researcher and sessional lecturer.</p>
 <p>I study bilingual cognition: how people process meaning in a second language, and how the languages they already know shape the way they think about events as they read and speak. Most of my work uses experimental methods such as self-paced reading and eye-tracking, often alongside language models and other computational tools.</p>
 <p>I also teach psycholinguistics, bilingualism, applied linguistics and quantitative methods, and I’ve been an English teacher since 2009. Beyond my core research, I’m interested in AI in language teaching, attitudes towards languages and language science, and teacher training.</p>
 <blockquote class="blockquote">
@@ -4400,6 +4400,11 @@ vertical-align: -.125em;
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

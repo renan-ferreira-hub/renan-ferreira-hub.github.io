@@ -33,7 +33,7 @@ format:
 :::{#about-heading}
 
 
-Hi! I'm a psycholinguist at the Federal University of Pelotas (UFPEL (https://portal.ufpel.edu.br/en/)), Brazil, where I work as a researcher and sessional lecturer.
+Hi! I'm a psycholinguist at the Federal University of Pelotas ([UFPEL](https://portal.ufpel.edu.br/en/)), Brazil, where I work as a researcher and sessional lecturer.
 
 I study bilingual cognition: how people process meaning in a second language, and how the languages they already know shape the way they think about events as they read and speak. Most of my work uses experimental methods such as self-paced reading and eye-tracking, often alongside language models and other computational tools.
 
