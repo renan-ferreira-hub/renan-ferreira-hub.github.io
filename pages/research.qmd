@@ -6,7 +6,7 @@ title: "Research"
 
 ### Processing motion in a second language
 
-*With Daniel Schmidtke (McMaster University) and Bernardo Limberger (UFPEL)* · Self-paced reading
+*With Daniel Schmidtke (McMaster University) and Bernardo Limberger (UFCSPA)* · Self-paced reading
 
 Do bilinguals bring their first language's way of describing motion into reading in a second language? This project tests how Portuguese–English bilinguals read English sentences that package [manner]{.smallcaps} and [path]{.smallcaps} in English-typical (satellite-framed), Portuguese-typical (verb-framed) and hybrid ways. With data from over 160 participants and mixed-effects models, we ask how proficiency and crosslinguistic influence shape reading times, and when conceptual restructuring shows up during L2 reading.
 
