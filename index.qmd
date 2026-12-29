@@ -1,23 +1,29 @@
 ---
-title: "Daniela Palleschi"
+title: "Renan Ferreira"
 # date-modified: last-modified
 about:
   id: about-heading
   template: trestles
   image: images/profile.png
   links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/dpalleswho
-    - icon: github
-      text: Github
-      href: https://github.com/daniela-palleschi
-    - icon: gitlab
-      text: GitLab
-      href: https://scm.cms.hu-berlin.de/pallescd
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/renancferreira/
+    - icon: instagram
+      text: Instagram
+      href: https://www.instagram.com/renan.linguist
     - icon: google
       text: Google Scholar
-      href: https://scholar.google.com/citations?user=3hLUG68AAAAJ&hl=en
+      href: https://scholar.google.com/citations?hl=en&user=fgJc9hUAAAAJ
+    - icon: r-square
+      text: Research Gate
+      href: https://www.researchgate.net/profile/Renan-Ferreira-5
+    - icon: person-vcard
+      text: ORCID
+      href: https://orcid.org/0000-0001-9267-6216
+    - icon: file-earmark-person
+      text: Lattes
+      href: https://busca-cv-lattes.cnpq.br/curriculo/7600968312584263
 format:
   html:
     code-tools: false
@@ -27,44 +33,31 @@ format:
 :::{#about-heading}
 
 
-I am currently research data manager and data science consultant at the [Leibniz-Centre General Linguistics](https://www.leibniz-zas.de/de/) (ZAS: Leibniz-Zentrum Allgemeine Sprachwissenschaft). I was formerly researcher and statistics consultant at the Institute of German Language and Linguistics at the Humboldt-Universität zu Berlin where I also completed my doctorate under the supervision of Prof. Pia Knoeferle. During my PhD I was a doctoral fellow at the Einstein Center for Neurosciences at the Charité - Universitätsmedizin Berlin, and part of the doctoral program at the Berlin School of Mind and Brain. My research interests include the processing of temporal relations and high-level real-world knowledge, and language processing more broadly.
+Hi! I'm a psycholinguist at the Federal University of Pelotas (UFPEL (https://portal.ufpel.edu.br/en/)), Brazil, where I work as a researcher and sessional lecturer.
+
+I study bilingual cognition: how people process meaning in a second language, and how the languages they already know shape the way they think about events as they read and speak. Most of my work uses experimental methods such as self-paced reading and eye-tracking, often alongside language models and other computational tools.
+
+I also teach psycholinguistics, bilingualism, applied linguistics and quantitative methods, and I've been an English teacher since 2009. Beyond my core research, I'm interested in AI in language teaching, attitudes towards languages and language science, and teacher training.
+
+> *"But what if language is not so much a garment as a prepared road or groove?"*  
+> — Edward Sapir
+
+### Education
+
+- **PhD in Linguistics**, 2023 (Federal University of Pelotas - UFPEL - Brazil)
+- **MA in Language Studies**, 2018 (Federal University of Pelotas - UFPEL - Brazil)
+- **BA/Teaching degree in English Language and Literature**, 2010 (Federal University of Pelotas - UFPEL - Brazil)
+
+### Research interests
+
+- Bilingualism/Multilingualism
+- Second language acquisition
+- Psycholinguistics of reading
+- Linguistic relativity
 
 ## Contact
 
-```{r}
-pacman::p_load(tidyverse, gt)
+**Email:** `renancastroferreira [at] outlook [dot] com`
 
-tribble(
-  ~"x", ~"y",
-  "Email", "palleschi [at] leibniz [dash] zas [dot] de (N.B., I don't speak Italian!)",
-  "Sitz", "Room 1.19, Leibniz-Zentrum Allgemeine Sprachwissenschaft (ZAS), Pariser Str. 1, 10719 Berlin"
-) %>% 
-  gt() |> 
-  tab_options(column_labels.hidden = TRUE)
-```
-
-## News
-
-In **May 2026** I had two new articles published in [*Acta Psychologica*](https://doi.org/10.1016/j.actpsy.2026.106579) and in [*Language and Cognition*](https://doi.org/10.1017/langcog.2026.10068).
-
-In **May 2026** I gave a workshop on [*R for Publication*](https://daniela-palleschi.github.io/publishr/) for members of my institute, focusing on using R and Quarto to write reproducible, publication-ready manuscripts ([GitHub](https://github.com/daniela-palleschi/publishr), [website](https://daniela-palleschi.github.io/publishr/)).
-
-In **May 2025** I had a [new article published](https://doi.org/10.5070/G6011.19481) in *Glossa Pscycholinguistics*.
-
-I was on parental leave from **October 2024 until December 2025**.
-
-On **September 1st, 2024** I started a new position at the [Leibniz-Centre General Linguistics](https://www.leibniz-zas.de/de/) (ZAS: Leibniz-Zentrum Allgemeine Sprachwissenschaft) as research support staff for data science and research data management.
-
-In **September 2024** I had a poster at the 30th [AMLaP](https://amlap2024.ed.ac.uk/) (Architectures and Mechanisms for Language Processing) in Edinburgh, Scotland.
-
-In **August 2024** I gave a workshop at the [Summer School of Linguistics](https://ssol.ff.cuni.cz/ssol-2024/) entitled *Open Science Practices for Linguistic Research: Reproducible Analyses in R* in České Budějovice (Budweis), Czechia.
-
-In **May 2024** I gave a talk entitled *Elvis is dead: lifeme-tense congruence effects for the past, present (perfect), and future* at [Chronos 15](https://chronos15.sciencesconf.org/) in Toulouse, France. The abstract for the talk is on pages 27-28 in the [book of abstracts](https://chronos15.sciencesconf.org/data/pages/book_chronos15.pdf).
-
-On **April 8th, 2024** I successfully defended my doctoral thesis!
-
-In **June 2023** I submitted my [doctoral thesis](https://twitter.com/dpalleswho/status/1671621403240480774)!
-
-In **February 2023** I started a new position as a statistics consultant for the Institut für deutsche Sprache und Linguistik at the Humboldt-Universität zu Berlin.
 
 :::

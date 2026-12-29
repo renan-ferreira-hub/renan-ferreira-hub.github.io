@@ -1,0 +1,39 @@
+---
+title: "Research"
+---
+
+## Current projects
+
+### Processing motion in a second language
+
+*With Daniel Schmidtke (McMaster University) and Bernardo Limberger (UFPEL)* · Self-paced reading
+
+Do bilinguals bring their first language's way of describing motion into reading in a second language? This project tests how Portuguese–English bilinguals read English sentences that package [manner]{.smallcaps} and [path]{.smallcaps} in English-typical (satellite-framed), Portuguese-typical (verb-framed) and hybrid ways. With data from over 160 participants and mixed-effects models, we ask how proficiency and crosslinguistic influence shape reading times, and when conceptual restructuring shows up during L2 reading.
+
+**Outputs:** [methods paper in *Fórum Linguístico* (2026)](https://periodicos.ufsc.br/index.php/forum/article/view/111809) · [pilot study, UFPEL Graduate Studies Conference 2024](https://cti.ufpel.edu.br/siepe/arquivos/2024/LA_03940.pdf) · [talks](talks.qmd) · journal article in preparation
+
+### Do genre labels tell us how people read?
+
+*With Victor Kuperman (McMaster University)* · Eye-tracking corpora · Mixed-effects models and classification
+
+Eye-movement studies often compare texts labelled by where they come from, such as news, popular science or fiction, and take reading differences as evidence that genres are psychologically real. This project tests that assumption. Using the RastrOS eye-movement corpus of Brazilian Portuguese and an English corpus (EMTeC), we ask whether genre labels explain reading behaviour beyond lexical and text-complexity measures, and whether the labels can be recovered from eye movements alone.
+
+**Outputs:** [talks at LACEM 2025, CELSUL 2026 and ARiEAL](talks.qmd) · manuscript under review
+
+### What people want to know about language
+
+*With Victor Kuperman (McMaster University)* · Survey data · Sentence embeddings and clustering
+
+What do non-linguists want to know about language, and how does that compare with what they think linguists study? This project analyses free-text answers from over 2,000 people in six samples: Brazilian and European Portuguese, Latin American and European Spanish, and French from France and Canada. Using multilingual sentence embeddings and clustering, we map the topics people raise and compare them across languages and regions.
+
+**Status:** analysis in progress
+
+## Past projects
+
+### Conceptual transfer in motion expression (PhD, 2023)
+
+*Supervised by Isabella Mozzillo (UFPEL)* · Production experiments
+
+My doctoral research asked whether Brazilian learners of English describe motion events in English the Portuguese way. Production tasks with 105 participants, comparing monolingual and bilingual groups, showed strong conceptual crosslinguistic influence. More proficient speakers moved towards English-typical patterns and produced hybrid forms, a sign of conceptual restructuring. It was one of the first studies to document conceptual transfer between Portuguese and English.
+
+**Outputs:** [thesis (in Portuguese)](https://guaiaca.ufpel.edu.br/bitstream/handle/prefix/14465/Tese_RENAN%20CASTRO%20FERREIRA.pdf?sequence=1&isAllowed=y) · [article in *Alfa* (2021)](https://www.scielo.br/j/alfa/a/F96gc7XKpPMr6JG3tYscRGQ/?lang=en) · [conference paper, 2023 (in Portuguese)](https://cti.ufpel.edu.br/siepe/arquivos/2023/LA_01512.pdf) · two best paper awards at UFPEL's Graduate Studies Conference

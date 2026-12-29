@@ -3,44 +3,31 @@ project:
   output-dir: docs
 
 website:
-  title: "Daniela Palleschi"
-  twitter-card: 
-    site: "@dpalleswho"
+  title: "Renan Ferreira"
   navbar:
+    background: "#1D3557"
+    foreground: "#FFFFFF"
     left:
       - href: index.qmd
         text: Home
-      - href: https://daniela-palleschi.github.io/blog/
-        text: Blog
-      - pages/about.qmd
-      - href: pages/cv.qmd
-        text: CV
-      - pages/publications.qmd
-      - pages/presentations.qmd
+      - href: pages/research.qmd
+        text: Research
+      - href: pages/publications.qmd
+        text: Publications
+      - href: pages/talks.qmd
+        text: Talks
       - href: pages/teaching.qmd
         text: Teaching
-      - text: "Resources"
-        menu:
-          - pages/resources.qmd
-          - href: https://daniela-palleschi.github.io/workflow/
-            text: Workflow
+      - href: pages/cv.qmd
+        text: CV
     tools:
-      - icon: twitter
-        href: https://twitter.com/dpalleswho
+      - icon: instagram
+        href: https://www.instagram.com/renan.linguist/
       - icon: github
         menu:
           - text: Source Code
-            url:  https://github.com/daniela-palleschi/daniela-palleschi.github.io/
-  # sidebar:
-  #   style: "docked"
-  #   search: true
-  #   contents:
-  #     - index.qmd
-  #     - section: "Resources"
-  #       contents:
-  #         - pages/resources.qmd
-  #         - href: https://daniela-palleschi.github.io/workflow/
-  #           text: Workflow
+            url:  https://github.com/renan-ferreira-hub
+
 format:
   html:
     theme:
@@ -53,7 +40,6 @@ format:
     page-layout: full
     self-contained: true
 
-bibliography: references.bib
 csl: apa.csl
 
 execute:

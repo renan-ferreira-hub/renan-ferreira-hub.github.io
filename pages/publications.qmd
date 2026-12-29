@@ -2,33 +2,59 @@
 title: "Publications"
 ---
 
-## Journal articles
-
-\begingroup
-\setlength{\parindent}{-0.2in}
-\setlength{\leftskip}{0.2in}
-\setlength{\parskip}{8pt}
-
 ```{r}
+#| include: false
 pacman::p_load(RefManageR, here)
 bib <- ReadBib(here::here("publications.bib"), check = FALSE)
-BibOptions(bib.style = "authoryear", sorting = "ydnt")  # year descending
+BibOptions(bib.style = "authoryear", sorting = "ydnt", max.names = 10,
+           style = "markdown")
 ```
+
+## Journal articles
 
 ```{r}
 #| output: asis
 print(bib[bibtype = "Article"])
 ```
 
-
-## Peer-reviewed Conference Proceedings
+## Book chapters
 
 ```{r}
 #| output: asis
-print(bib[bibtype = "Proceedings"])
+print(bib[bibtype = "InCollection"])
 ```
 
+## Conference proceedings
 
+```{r}
+#| output: asis
+print(bib[bibtype = "InProceedings"])
+```
 
+## PhD thesis
 
-\endgroup
+```{r}
+#| output: asis
+print(bib[bibtype = "PhdThesis"])
+```
+
+## Under review and in preparation
+
+```{r}
+#| output: asis
+print(bib[bibtype = "Unpublished"])
+```
+
+## Book review
+
+```{r}
+#| output: asis
+print(bib[keywords = "review"])
+```
+
+## Popular science writing
+
+```{r}
+#| output: asis
+print(bib[keywords = "popular"])
+```

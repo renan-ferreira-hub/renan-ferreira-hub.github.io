@@ -2,165 +2,158 @@
 title: "Curriculum Vitae"
 ---
 
-View PDF [here](https://github.com/daniela-palleschi/cv/blob/main/cv.pdf)
+renancastroferreira [at] outlook [dot] com · ORCID [0000-0001-9267-6216](https://orcid.org/0000-0001-9267-6216) · Pelotas, RS, Brazil
+
+Full academic CV in Portuguese on [Lattes](https://lattes.cnpq.br/7600968312584263).
 
 ## Academic appointments
 
-**Statistics consultant and Scientific staff member (wiss. Mitarbeiterin)** [2023 - present]{style="float:right"}<br>
-Humboldt-Universität zu Berlin, Institute for German Langauge and Linguistics 
-<br>
+**Sessional Lecturer** [2026]{style="float:right"}<br>
+Center for Languages and Communication, Federal University of Pelotas (UFPEL), Brazil
 
-**Research Fellow (wiss. Mitarbeiterin)** [2019 - 2023]{style="float:right"}  <br> 
-Humboldt-Universität zu Berlin, Institute for German Langauge and Linguistics <br>
-DFG Grant KN 897/9-1: ‘Effects of lifetime and fact knowledge in language comprehension’
+**Postdoctoral Fellow** [2024 - 2026]{style="float:right"}<br>
+Graduate Program in Languages and Literatures, Federal University of Pelotas (UFPEL), Brazil<br>
+Project: Processing motion lexicalization patterns in a foreign language: a self-paced reading study with L1-Portuguese/FL-English bilinguals<br>
+Supervisor: Dr Bernardo Limberger · Collaborator: Dr Daniel Schmidtke (McMaster University)
+
+**Visiting Postdoctoral Researcher** [Jan - Apr 2024]{style="float:right"}<br>
+MELD Bilingualism Lab, Centre for Advanced Research in Experimental and Applied Linguistics (ARiEAL), McMaster University, Canada<br>
+Project: Using a self-paced reading paradigm to investigate the processing of motion lexicalization patterns in bilinguals<br>
+Supervisor: Dr Anna Moro · Collaborator: Dr Daniel Schmidtke
 
 ## Education
 
-**Humboldt-Universität zu Berlin**, Institute for German Langauge and Linguistics [2018 - present]{style="float:right"}<br> 
-Doctoral candidate in Psycholinguistics
+**Ph.D. in Linguistics** (Acquisition, Variation and Teaching) [2018 - 2023]{style="float:right"}<br>
+Graduate Program in Languages and Literatures, Federal University of Pelotas, Brazil<br>
+Thesis: Conceptual transfer in motion event lexicalization in L1-Portuguese/FL-English bilinguals<br>
+Supervisor: Dr Isabella Mozzillo
 
-**Berlin School of Mind and Brain**, Humboldt-Universität zu Berlin [2017 - present]{style="float:right"}<br>
-Doctoral student
+**M.A. in Linguistics** [2016 - 2018]{style="float:right"}<br>
+Graduate Program in Languages and Literatures, Federal University of Pelotas, Brazil<br>
+Thesis: Cross-linguistic similarities between Portuguese and English and the phrasal verbs: the perception of EFL learners<br>
+Supervisor: Dr Isabella Mozzillo
 
-**Einstein Center for Neurosciences Berlin**, Charité - Universitätsmedizin Berlin [ 2017 - present]{style="float:right"}t<br>
-Doctoral fellow
+**B.A./Teaching Degree in English Language and Literature** (Licenciatura em Letras) [2006 - 2010]{style="float:right"}<br>
+Center for Languages and Communication, Federal University of Pelotas, Brazil
 
-**University of Eastern Finland (FI), University of Potsdam (DE), University of Groningen (NL)** <br>
- M.Sc. in Clinical Linguistics (Erasmus Mundus joint Master Degree) [2017]{style="float:right"}
+## Research interests
 
-**University of Finland** <br>
-M.A. in Clinical Linguistics [2017]{style="float:right"}
+Psycholinguistics · Bilingualism and multilingualism · Second language acquisition · Crosslinguistic influence · Experimental linguistics · Linguistic relativity · Reading
 
-**University of Toronto** <br>
-B.A. Honours Specialist in Linguistics [2012]{style="float:right"}
+## Honours and awards
 
-## Awards and Fellowships
+**ARiEAL International Scholar Award** [2023]{style="float:right"}<br>
+Centre for Advanced Research in Experimental and Applied Linguistics (ARiEAL), McMaster University, Canada
 
-**Einstein Center for Neuroscience Berlin**, Charité - Universitätsmedizin Berlin [2017 - 2019]{style="float:right"}<br>
-Doctoral scholarship
+**Best paper in Languages, Linguistics and Arts, XXV Graduate Studies Conference** [2023]{style="float:right"}<br>
+Federal University of Pelotas, Brazil<br>
+Paper: Interlanguage on the conceptual level: evidence of crosslinguistic influence and conceptual restructuring of motion in L1-Portuguese/FL-English bilinguals
 
-## Teaching Experience
+**Best paper in Languages, Linguistics and Arts, XXIV Graduate Studies Conference** [2022]{style="float:right"}<br>
+Federal University of Pelotas, Brazil<br>
+Paper: Motion lexicalization in Portuguese: exploring MANNER salience
 
-See [Teaching](https://daniela-palleschi.github.io/pages/teaching.html)
+## Grants and funding
 
-**Regression for Linguists** [2023/24]{style="float:right"}<br>
-M.A. course, Institute for German Language and Linguistics, Humboldt-Universität zu Berlin
+**Postdoctoral research fellowship, CAPES Institutional Postdoctoral Program (PIPD)** [2024 - 2025]{style="float:right"}<br>
+Brazilian Federal Agency for Support and Evaluation of Graduate Education (CAPES)
 
-**Angewandte Datenverarbeitung und Visualisierung** [2023-2024]{style="float:right"}<br>
-B.A. course, Institute for German Language and Linguistics, Humboldt-Universität zu Berlin
+**Master's scholarship** [2017]{style="float:right"}<br>
+Brazilian Federal Agency for Support and Evaluation of Graduate Education (CAPES)
 
-**Reproducible analysis reports with eye-tracking reading time data** [2023]{style="float:right"}<br>
-M.A. course, Institute for German Language and Linguistics, Humboldt-Universität zu Berlin
+## Teaching experience
 
-**Introduction to Ibex and PennController: Internet-based experiments** (workshop) [2020]{style="float:right"}<br>
-Institute for German Language and Linguistics, Humboldt-Universität zu Berlin
+See [Teaching](teaching.qmd) for the full list of courses.
 
-**Introduction to Statistics with R and RStudio**[2019-2020]{style="float:right"} <br>
-M.A. course, Institute for German Language and Linguistics, Humboldt-Universität zu Berlin
+**Sessional Lecturer**, undergraduate courses [2026]{style="float:right"}<br>
+Federal University of Pelotas: Psycholinguistics; Applied Linguistics and Portuguese Language Teaching; Reading and Writing in Portuguese; Portuguese Language for Journalism; Reading and Writing; Information and Communication Technologies
 
-**Language and the Brain** (tutorial) [2018, 2019, 2020]{style="float:right"}<br>
-Berlin School of Mind and Brain (M.A. program), Humboldt-Universität zu Berlin <br> 
-Accompanied lectures from Prof. Pia Knoeferle and Prof. Friedemann Pulvermüller
+**Instructor**, graduate courses (M.A. and Ph.D.) [2024 - 2025]{style="float:right"}<br>
+Federal University of Pelotas: Quantitative Data Analysis; Bilingualism and Multilingualism: Psycholinguistic Perspectives; Topics in Quantitative Data Analysis Methodology
 
-## Non-academic experience
+**Instructor**, undergraduate courses [2019]{style="float:right"}<br>
+Federal University of Pelotas: Applied Linguistics and English Language Teaching II; English for Academic Reading
 
-**Teacher of English as a Second Language** (adults and children) [2012-2017]{style="float:right"}<br>
-Marcus Evans Linguarama, Berlin, Germany
+**Teacher Trainer** [2017 - 2019]{style="float:right"}<br>
+Federal University of Pelotas: Challenges and Strategies in Foreign Language Teaching; Foreign Language Teaching: Techniques and Approaches; Contact in Foreign Language Learning: Transfer and Influence
 
-**TESOL Certification** (Teacher of English to Speakers of Other Languages) [2012]{style="float:right"}<br>
-SOL International School of Language, Toronto, Canada
+## Language teaching
+
+**ESL Teacher**, Quintana Bilingual School, Brazil [2021 - 2023]{style="float:right"}<br>
+English as a second language for grades 4 to 7; Cambridge YLE preparation; teacher training on English for Specific Purposes and proficiency exam preparation; language awareness project on bilingualism
+
+**EFL Teacher**, Yázigi Pelotas, Brazil [2011 - 2023]{style="float:right"}<br>
+English as a foreign language for children and adults (CEFR A1-C1); Cambridge FCE preparation
+
+**EFL Teacher**, The Place English School, Brazil [2009 - 2010]{style="float:right"}<br>
+English as a foreign language for children and adults (CEFR A1-B1)
+
+## Academic supervision
+
+**De Julio, T.** (M.A., co-supervisor) [2025]{style="float:right"}<br>
+Colliding particles to study the linguistic universe: investigating the relationship between declarative memory and syntactic performance in Klingon
+
+**Silva, J. B. da** (B.A. in English/Portuguese Translation, supervisor) [2025]{style="float:right"}<br>
+Invisible English: the use of calques by Brazilians in digital environments
+
+**Mendes, B. M.** (undergraduate research, supervisor) [2025]{style="float:right"}<br>
+Multilingual processing and eye-tracking
 
 ## Publications
 
-See [Publications](https://daniela-palleschi.github.io/pages/publications.html)
+See [Publications](publications.qmd)
 
-## Presentations
+## Talks
 
-See [Presentations](https://daniela-palleschi.github.io/pages/presentations.html)
+See [Talks](talks.qmd)
 
-## Workshops, summer schools, journal clubs (attendance)
+## Peer review
 
-### Data Analyses
+Ad hoc reviewer for *Applied Psycholinguistics*; *The Mental Lexicon*; *Ilha do Desterro*; *Revista Gatilho* (UFJF); *#Tear: Revista de Educação, Ciência e Tecnologia* (IFRS); *Tesouro Linguístico* (LAPLIMM blog, UFPEL)
 
-**Intro to Bayesian Analyses for Speech and Language Scientists**[2022]{style="float:right"}<br>
-University of Konstanz, Germany<br>
-Workshop taught by Dr Stefano Coretta
+## Conference organisation
 
-**Introduction to Bayesian data analysis**[2022]{style="float:right"}<br>
-Summer School in Statistical Methods for Linguistics and Psychology (SMLP), Universität Potsdam, Germany<br>
-Summer school taught by Shravan Vasishth, assisted by Anna Laurinavichyute
+**EPA! Encontro de Pesquisas em Andamento**, Federal University of Pelotas [2025, 2026]{style="float:right"}<br>
+Organiser and session chair
 
-**Generalised Additive Modelling in Statistics**[2022]{style="float:right"} 
-Leibniz-Zentrum Allgemeine Sprachwissenschaft (ZAS Berlin), Germany
-Workshop taught by Màrton Sóskuthy
+**Ciclo de Palestras em Psicolinguística**, Federal University of Pelotas [2025]{style="float:right"}<br>
+Organiser
 
-**Advanced methods in frequentist statistics with Julia** [2021]{style="float:right"}<br>
-Summer School in Statistical Methods for Linguistics and Psychology (SMLP), Universität Potsdam, Germany<br>
-Taught by Phillip Alday, Douglas Bates, and Reinhold Kliegl
+**Jornada de Estudos da Linguagem**, Federal University of Pelotas [2017, 2018]{style="float:right"}<br>
+Organiser (3rd and 4th editions); session chair at the 4th, 5th (2019) and 7th (2024) editions
 
-**Foundational methods in frequentist statistics** [2020]{style="float:right"}<br>
-Summer School in Statistical Methods for Linguistics and Psychology (SMLP), Universität Potsdam, Germany<br>
-Taught by Daniel Schad
+**Congresso de Iniciação Científica**, Federal University of Pelotas [2020, 2023]{style="float:right"}<br>
+Session chair (XXVIII and XXIX editions)
 
-### Methods and MetaScience
+## Additional training
 
-**Coding Club::Creating an R Package**, led by Prof. Lisa DeBruine [2022]{style="float:right"}<br>
-Creating an R package to share code and data from a research project
+**Analyzing and reporting eye-movement data** [2025]{style="float:right"}<br>
+Pontificia Universidad Católica de Valparaíso (PUCV), Chile
 
-**Git Collaborative**, Max Planck Institute for Psycholinguistics [2022]{style="float:right"}<br>
-Workshop
+**Translating research questions into eye-movement studies** [2025]{style="float:right"}<br>
+Pontificia Universidad Católica de Valparaíso (PUCV), Chile
 
-**Git Basics**, Max Planck Institute for Psycholinguistics [2022]{style="float:right"}<br>
-Workshop
+**Summer School of Linguistics: construction grammar; academic writing; corpus linguistics (data scraping)** [2025]{style="float:right"}<br>
+Grupo de Estudos Linguísticos do Estado de São Paulo (GEL), Unicamp, Brazil
 
-**Data wrangling and reproducible reports with tidyverse and R-markdown** [2021]{style="float:right"}<br>
-Workshop
+**EMLaR XXI: Experimental Methods in Language (Acquisition) Research** [2025]{style="float:right"}<br>
+Utrecht University (online)
 
-### Open Science
+**Career Essentials in Generative AI** [2025]{style="float:right"}<br>
+Microsoft and LinkedIn Learning
 
-**ReproducibiliTea**, Berlin chapter [2021]{style="float:right"}<br>
-Journal Club
+**Programming with Python Professional Certificate; R for Data Science; Project Management** [2024]{style="float:right"}<br>
+LinkedIn Learning
 
-## Organisation
+**Teaching English Online** [2020]{style="float:right"}<br>
+Cambridge English Assessment (online)
 
-**Friday Primes**, monthly meet-up for Early Career Researchers in psycholinguistics[2020 - present]{style="float:right"}<br>
-Co-organisers: Radim Lacina (University of Potsdam) and Onur Özsoy
+**Describing Contact Languages: The English Creoles of Africa and the Americas** (Prof. Kofi Yakpo, University of Hong Kong) [2018]{style="float:right"}<br>
+Federal University of Santa Catarina, Brazil
 
-**Embodied and Situated Language Processing and AttLis**, joint conference [2019]{style="float:right"}<br>
-Humboldt-Universität zu Berlin, Germany<br>
-Co-organisers: Aine Ito, Camilo R. Ronderos, Huong Nguyen, Katja Mquate
+**El contacto lingüístico en la Amazonia: áreas, procesos y metodologías** (Prof. Lev Michael, UC Berkeley) [2018]{style="float:right"}<br>
+Federal University of Santa Catarina, Brazil
 
-**Architecture and Mechanisms for Language Processing** [2018]{style="float:right"}<br> 
-On-site organisation
+## Languages
 
-## Memberships
-
-**Cognitive Science Society** [2020 - present]{style="float:right"}<br>
-**Berlin School of Mind and Brain**, Humboldt-Universität zu Berlin [2018 - present]{style="float:right"}<br>
-**Einstein Center for Neurosciences Berlin**, Charité - Universitätsmedizin Berlin [2017 - present]{style="float:right"}<br>
-
-## Technical skills
-
-Eye-tracking (EyeLink 1000, Experiment Builder, EyeLink DataViewer)<br>
-Internet-based experiments (PCIbex, Prolific, ClickWorker)<br>
-EEG data collection (BrainProducts)<br>
-Audio processing (Praat, Audacity)<br>
-R and RStudio (data wrangling, analysis, visualisation)<br>
-Technical writing/Dynamic reports (Quarto, RMarkdown, LaTeX)<br>
-Version control (Git, GitHub, GitLab)
-
-## Language competences
-
-English (native)
-
-German (Intermediate)
-
-## References
-
-Available upon request
-\vfill
-
-
-
-
-
+Portuguese (native) · English (advanced; Cambridge CAE, C1) · Spanish (intermediate) · Russian (pre-intermediate)

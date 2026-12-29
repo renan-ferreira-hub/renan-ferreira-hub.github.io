@@ -1,0 +1,60 @@
+---
+title: "Talks"
+---
+
+## Invited talks
+
+**Brown Bag Series, Centre for Advanced Research in Experimental and Applied Linguistics (ARiEAL)**, McMaster University, Canada [2026]{style="float:right"}<br>
+"Reading across genres: eye-movement evidence from Brazilian Portuguese"
+
+**Research Group in Written Language Acquisition (GEALE)**, Federal University of Pelotas, Brazil [2026]{style="float:right"}<br>
+"Artificial Intelligence and Language Acquisition Research"
+
+**Brown Bag Series, Centre for Advanced Research in Experimental and Applied Linguistics (ARiEAL)**, McMaster University, Canada [2025]{style="float:right"}<br>
+"Thinking for reading: how bilinguals process motion in English as a foreign language"
+
+**Ciclo de Palestras em Psicolinguística, LAPLIMM**, Federal University of Pelotas, Brazil [2024]{style="float:right"}<br>
+"A influência das línguas no pensamento: insights da pesquisa sobre a mente bilíngue" [The influence of language on thought: insights from research on the bilingual mind]
+
+**Brown Bag Series, Centre for Advanced Research in Experimental and Applied Linguistics (ARiEAL)**, McMaster University, Canada [2024]{style="float:right"}<br>
+"Bilingual minds in motion: exploring conceptual transfer in the use of English as a foreign language"
+
+
+## Conference presentations
+
+### International
+
+**Latin American Conference on Eye Movements (LACEM)**, Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile [2025]{style="float:right"}<br>
+***Ferreira, R. C.***, Kuperman, V. "Reading Brazilian Portuguese across genres: insights from a passage-reading eye-movement corpus" (talk)
+
+**Latin American Conference on Eye Movements (LACEM)**, Pontificia Universidad Católica de Valparaíso, Viña del Mar, Chile [2025]{style="float:right"}<br>
+***Ferreira, R. C.***, Carvalho, B. N., Kuperman, V., Rothe-Neves, R. "Which textual features actually influence natural reading behavior? A correlation analysis of NILC-Metrix measures and eye-tracking data from Brazilian Portuguese" (poster)
+
+**Words in the World International Conference**, Brock University, University of Alberta and University of Windsor (online) [2023]{style="float:right"}<br>
+***Ferreira, R. C.*** "Conceptual transfer in the lexicalization of motion events by L1-Portuguese/FL-English bilinguals" (poster)
+
+**Workshop "Can motion event construal be taught or restructured? Evidence from bilinguals and L2 learners"**, University of Reading (online) [2021]{style="float:right"}<br>
+***Ferreira, R. C.***, Mozzillo, I. "Surveying motion lexicalisation patterns in L1-Portuguese/FL-English bilinguals" (poster)
+
+**II Congresso Internacional de Estudos em Linguagem**, Universidade Estadual de Ponta Grossa, Brazil [2017]{style="float:right"}<br>
+***Ferreira, R. C.***, Mozzillo, I. "Similaridades translinguísticas entre português e inglês na aprendizagem de phrasal verbs: a percepção de aprendizes de inglês-LE" [Cross-linguistic similarities between Portuguese and English in the learning of phrasal verbs: the perceptions of FL-English learners] (talk)
+
+**Simpósio Internacional de Línguas e Culturas em Contato**, Universidade Federal do Rio de Janeiro, Brazil [2017]{style="float:right"}<br>
+***Ferreira, R. C.*** "Similaridades translinguísticas e transferência na aprendizagem de russo como L3: um estudo de caso" [Crosslinguistic similarities and transfer in the learning of Russian as an L3: a case study] (talk)
+
+### National (Brazil)
+
+**XVI Encontro do CELSUL (Círculo de Estudos Linguísticos do Sul)**, UFRGS/UFCSPA, Porto Alegre, Brazil [2026]{style="float:right"}<br>
+***Ferreira, R. C.*** "Leitura em português brasileiro: o peso de preditores lexicais, métricas textuais e rótulos de gênero" [Reading in Brazilian Portuguese: the weight of lexical predictors, text-based metrics and genre labels] (talk)
+
+**Escola de Linguística do GEL (Grupo de Estudos Linguísticos do Estado de São Paulo)**, Universidade Estadual de Campinas, Brazil [2025]{style="float:right"}<br>
+***Ferreira, R. C.***, Schmidtke, D., Limberger, B. K. "Crosslinguistic influence and conceptual restructuring in the processing of motion lexicalization patterns: insights from self-paced reading in L1-Portuguese/L2-English bilinguals" (talk)
+
+**XXV Graduate Studies Conference, 3MT (Three-Minute Thesis competition)**, Federal University of Pelotas, Brazil [2023]{style="float:right"}<br>
+***Ferreira, R. C.*** "Conceptual transfer in motion event lexicalization in L1-Portuguese/FL-English bilinguals" (talk)
+
+**X Encontro da Associação Brasileira de Estudos do Contato Linguístico (ABECS)**, Universidade Federal de Santa Catarina, Brazil [2018]{style="float:right"}<br>
+***Ferreira, R. C.*** "Cross-linguistic similarities between Portuguese and English and the phrasal verbs: the perception of learners of English as a foreign language" (talk)
+
+**VIII Seminário Nacional sobre Linguagem e Ensino (SENALE)**, Universidade Católica de Pelotas, Brazil [2016]{style="float:right"}<br>
+***Ferreira, R. C.*** "Similaridades translinguísticas entre português e inglês: os phrasal verbs" [Cross-linguistic similarities between English and Portuguese: the phrasal verbs] (talk)
