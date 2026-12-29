@@ -5,6 +5,7 @@ project:
     - CNAME
 
 website:
+  favicon: favicon.png
   title: "Renan Ferreira"
   navbar:
     background: "#1D3557"
